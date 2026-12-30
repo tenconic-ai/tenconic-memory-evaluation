@@ -1,0 +1,7 @@
+# Third-party attribution / 제3자 자료 출처
+
+Peer panel scores come from MemTensor's [OmniMemEval Reproduced Results](https://github.com/MemTensor/OmniMemEval/blob/0b1ea8d28aa2d3e03ac4a6aee17b3006a131da7d/docs/user_memory/results.md), snapshot 8 October 2026. They are the rounded values of a separately published table, converted to a 0–1 scale. Published Reference and Reproduced Results are distinct. This release uses Reproduced Results. The Apache License 2.0 and NOTICE are retained in `notices/`.
+
+Panel names refer to [LoCoMo](https://github.com/snap-research/locomo), [LongMemEval](https://github.com/xiaowu0162/LongMemEval), [BEAM](https://huggingface.co/datasets/Mohammadta/BEAM), [PersonaMem-v2](https://huggingface.co/datasets/bowen-upenn/PersonaMem-v2), and [HaluMem](https://huggingface.co/datasets/IAAR-Shanghai/HaluMem). The LongMemEval MIT notice is also retained in `notices/`. No original questions, conversations, answers, options, rubrics, or model prompts are provided. Naming a benchmark does not imply its authors' endorsement.
+
+타 시스템 패널 점수는 MemTensor의 [OmniMemEval 재현 결과](https://github.com/MemTensor/OmniMemEval/blob/0b1ea8d28aa2d3e03ac4a6aee17b3006a131da7d/docs/user_memory/results.md) 2026년 10월 8일자 공개 표에서 가져온 반올림 수치이며, 0–1 척도로 옮겼습니다. Published Reference와 Reproduced Results는 다른 출처이고 이 공개본은 후자를 사용합니다. Apache 2.0, NOTICE 및 LongMemEval MIT 출처 고지는 `notices/`에 보존했습니다. 패널명은 위 벤치마크를 지칭하며 원본 질문·대화·답변·선택지·루브릭·모델 프롬프트를 포함하지 않습니다. 이름 사용이 원저자의 보증을 뜻하지는 않습니다.

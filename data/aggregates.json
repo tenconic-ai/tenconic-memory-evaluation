@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "release": "v9-20261230",
+  "system": "Tenconic",
+  "panels": [
+    {
+      "id": "locomo",
+      "label": "LoCoMo categories 1-4",
+      "n": 1540,
+      "sum": 1353.0
+    },
+    {
+      "id": "lme",
+      "label": "LongMemEval-S cleaned",
+      "n": 500,
+      "sum": 433.0
+    },
+    {
+      "id": "beam100k",
+      "label": "BEAM 100K",
+      "n": 400,
+      "sum": 278.70752621985315
+    },
+    {
+      "id": "beam10m",
+      "label": "BEAM 10M",
+      "n": 200,
+      "sum": 110.43447531401134
+    },
+    {
+      "id": "personamem",
+      "label": "PersonaMem v2 text 32K",
+      "n": 5000,
+      "sum": 1842.0
+    },
+    {
+      "id": "halumem",
+      "label": "HaluMem Medium",
+      "n": 3467,
+      "sum": 2996.0
+    }
+  ],
+  "peer_source": {
+    "name": "OmniMemEval Reproduced Results",
+    "snapshot_date": "2026-10-08",
+    "url": "https://github.com/MemTensor/OmniMemEval/blob/0b1ea8d28aa2d3e03ac4a6aee17b3006a131da7d/docs/user_memory/results.md",
+    "display_precision": "two decimals on 0-100 scale"
+  },
+  "peers": [
+    {
+      "system": "Mem0",
+      "scores": {
+        "locomo": 0.7768,
+        "lme": 0.56,
+        "beam100k": 0.7041,
+        "beam10m": 0.43329999999999996,
+        "personamem": 0.3676,
+        "halumem": 0.7364
+      }
+    },
+    {
+      "system": "Zep / Graphiti",
+      "scores": {
+        "locomo": 0.6383,
+        "lme": 0.7979999999999999,
+        "beam100k": 0.687,
+        "beam10m": 0.5611,
+        "personamem": 0.3234,
+        "halumem": 0.8170999999999999
+      }
+    },
+    {
+      "system": "Supermemory",
+      "scores": {
+        "locomo": 0.7353000000000001,
+        "lme": 0.6607,
+        "beam100k": 0.6598,
+        "beam10m": 0.5249,
+        "personamem": 0.39640000000000003,
+        "halumem": 0.5261
+      }
+    },
+    {
+      "system": "Viking",
+      "scores": {
+        "locomo": 0.6933,
+        "lme": 0.6107,
+        "beam100k": 0.7076,
+        "beam10m": 0.5814,
+        "personamem": 0.308,
+        "halumem": 0.7739
+      }
+    },
+    {
+      "system": "Cognee",
+      "scores": {
+        "locomo": 0.8348,
+        "lme": 0.518,
+        "beam100k": 0.593,
+        "beam10m": 0.5602,
+        "personamem": 0.2646,
+        "halumem": 0.726
+      }
+    },
+    {
+      "system": "Letta",
+      "scores": {
+        "locomo": 0.7712,
+        "lme": 0.7767000000000001,
+        "beam100k": 0.6922,
+        "beam10m": 0.523,
+        "personamem": 0.35119999999999996,
+        "halumem": 0.8543000000000001
+      }
+    },
+    {
+      "system": "Hindsight",
+      "scores": {
+        "locomo": 0.8199,
+        "lme": 0.722,
+        "beam100k": 0.7021999999999999,
+        "beam10m": 0.5975,
+        "personamem": 0.37979999999999997,
+        "halumem": 0.8399
+      }
+    },
+    {
+      "system": "EverOS",
+      "scores": {
+        "locomo": 0.8275,
+        "lme": 0.804,
+        "beam100k": 0.5864,
+        "beam10m": 0.47729999999999995,
+        "personamem": 0.3594,
+        "halumem": 0.8865999999999999
+      }
+    },
+    {
+      "system": "MemMachine",
+      "scores": {
+        "locomo": 0.7390000000000001,
+        "lme": 0.636,
+        "beam100k": 0.648,
+        "beam10m": 0.519,
+        "personamem": 0.3414,
+        "halumem": 0.4702
+      }
+    },
+    {
+      "system": "mem9",
+      "scores": {
+        "locomo": 0.7364,
+        "lme": 0.78,
+        "beam100k": 0.6575,
+        "beam10m": 0.573,
+        "personamem": 0.30760000000000004,
+        "halumem": 0.728
+      }
+    },
+    {
+      "system": "MemOS",
+      "scores": {
+        "locomo": 0.8883,
+        "lme": 0.892,
+        "beam100k": 0.6687000000000001,
+        "beam10m": 0.5675,
+        "personamem": 0.4058,
+        "halumem": 0.8090999999999999
+      }
+    },
+    {
+      "system": "Memori",
+      "scores": {
+        "locomo": 0.41340000000000005,
+        "lme": 0.20800000000000002,
+        "beam100k": null,
+        "beam10m": null,
+        "personamem": 0.33159999999999995,
+        "halumem": 0.4938
+      }
+    },
+    {
+      "system": "MemoryLake",
+      "scores": {
+        "locomo": 0.7249,
+        "lme": null,
+        "beam100k": null,
+        "beam10m": null,
+        "personamem": null,
+        "halumem": null
+      }
+    },
+    {
+      "system": "Backboard.io",
+      "scores": {
+        "locomo": 0.22399999999999998,
+        "lme": null,
+        "beam100k": null,
+        "beam10m": null,
+        "personamem": null,
+        "halumem": null
+      }
+    }
+  ]
+}
